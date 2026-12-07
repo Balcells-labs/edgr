@@ -1,0 +1,35 @@
+fecha_prevision,ticker,nombre,horizonte,sesiones,precio_base,minimo,maximo,confianza,direccion,version_modelo,estado
+2026-12-07,VWCE.DE,FTSE All-World (VWCE),1s,5,167.92,162.5186,173.501,0.8,sube,0.1,abierta
+2026-12-07,VWCE.DE,FTSE All-World (VWCE),1m,21,167.92,157.0371,179.5571,0.8,sube,0.1,abierta
+2026-12-07,^GSPC,S&P 500,1s,5,7297.0698,7037.5415,7566.169,0.8,sube,0.1,abierta
+2026-12-07,^GSPC,S&P 500,1m,21,7297.0698,6775.1146,7859.2364,0.8,sube,0.1,abierta
+2026-12-07,^NDX,Nasdaq-100,1s,5,26895.3906,25419.7103,28456.738,0.8,sube,0.1,abierta
+2026-12-07,^NDX,Nasdaq-100,1m,21,26895.3906,23958.1302,30192.7583,0.8,sube,0.1,abierta
+2026-12-07,^SOX,Semiconductores (SOX),1s,5,9362.4805,8292.875,10570.0425,0.8,sube,0.1,abierta
+2026-12-07,^SOX,Semiconductores (SOX),1m,21,9362.4805,7301.5851,12005.0701,0.8,sube,0.1,abierta
+2026-12-07,ANT,Anthropic,1s,5,126.0,102.1713,155.3861,0.8,sin dato,0.1,abierta
+2026-12-07,ANT,Anthropic,1m,21,126.0,81.9956,193.6202,0.8,sin dato,0.1,abierta
+2026-12-07,AMZN,Amazon,1s,5,254.52,238.8508,271.2172,0.8,sube,0.1,abierta
+2026-12-07,AMZN,Amazon,1m,21,254.52,223.4439,289.9181,0.8,sube,0.1,abierta
+2026-12-07,GOOGL,Alphabet (A),1s,5,285.39,264.4524,307.9853,0.8,baja,0.1,abierta
+2026-12-07,GOOGL,Alphabet (A),1m,21,285.39,244.1305,333.6226,0.8,baja,0.1,abierta
+2026-12-07,NVDA,NVIDIA,1s,5,138.81,120.8586,159.4278,0.8,sube,0.1,abierta
+2026-12-07,NVDA,NVIDIA,1m,21,138.81,104.5114,184.3647,0.8,sube,0.1,abierta
+2026-12-07,TSM,TSMC (ADR),1s,5,358.41,322.908,397.8152,0.8,sube,0.1,abierta
+2026-12-07,TSM,TSMC (ADR),1m,21,358.41,289.4278,443.8335,0.8,sube,0.1,abierta
+2026-12-07,ASML.AS,ASML,1s,5,1227.4,1116.7917,1348.963,0.8,sube,0.1,abierta
+2026-12-07,ASML.AS,ASML,1m,21,1227.4,1011.4224,1489.4971,0.8,sube,0.1,abierta
+2026-12-07,CRWD,CrowdStrike,1s,5,267.31,236.5501,302.0698,0.8,sube,0.1,abierta
+2026-12-07,CRWD,CrowdStrike,1m,21,267.31,208.0697,343.4168,0.8,sube,0.1,abierta
+2026-12-07,PANW,Palo Alto Networks,1s,5,466.61,413.0107,527.1652,0.8,sube,0.1,abierta
+2026-12-07,PANW,Palo Alto Networks,1m,21,466.61,363.3719,599.1793,0.8,sube,0.1,abierta
+2026-12-07,NET,Cloudflare (A),1s,5,384.01,334.3541,441.0404,0.8,sube,0.1,abierta
+2026-12-07,NET,Cloudflare (A),1m,21,384.01,289.135,510.0167,0.8,sube,0.1,abierta
+2026-12-07,MC.PA,LVMH,1s,5,397.55,381.9173,413.8226,0.8,baja,0.1,abierta
+2026-12-07,MC.PA,LVMH,1m,21,397.55,366.173,431.6156,0.8,baja,0.1,abierta
+2026-12-07,LULU,Lululemon,1s,5,102.56,94.9221,110.8125,0.8,baja,0.1,abierta
+2026-12-07,LULU,Lululemon,1m,21,102.56,87.5178,120.1876,0.8,baja,0.1,abierta
+2026-12-07,MRL.MC,Merlin Properties,1s,5,11.68,11.09,12.3014,0.8,baja,0.1,abierta
+2026-12-07,MRL.MC,Merlin Properties,1m,21,11.68,10.5028,12.9891,0.8,baja,0.1,abierta
+2026-12-07,KRC,Kilroy Realty,1s,5,34.11,32.2475,36.08,0.8,baja,0.1,abierta
+2026-12-07,KRC,Kilroy Realty,1m,21,34.11,30.4023,38.2698,0.8,baja,0.1,abierta
