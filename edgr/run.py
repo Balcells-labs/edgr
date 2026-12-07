@@ -24,6 +24,7 @@ import pandas as pd
 from . import config as C
 from . import formulas as F
 from . import carteras as K
+from . import seleccion as S
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(RAIZ, "data")
@@ -191,7 +192,7 @@ def pct(x):
     return "—" if x is None or (isinstance(x, float) and math.isnan(x)) else f"{x:+.1%}"
 
 
-def informe_md(hoy: str, filas: list[dict], sen: list[dict], evals: list[dict], carteras=None) -> str:
+def informe_md(hoy: str, filas: list[dict], sen: list[dict], evals: list[dict], carteras=None, sel=None) -> str:
     L = [f"# Edgr · informe del {hoy}", "",
          f"Modelo v{C.VERSION_MODELO}. Previsiones: rango con un {C.CONFIANZA:.0%} de confianza.", ""]
     L += ["## Señales del día (por prioridad)", ""]
@@ -201,6 +202,7 @@ def informe_md(hoy: str, filas: list[dict], sen: list[dict], evals: list[dict], 
             L.append(f"| {i} | {s['nombre']} | {s['tipo']} | {s['detalle']} | {s['prioridad']:.2f} |")
     else:
         L.append("Sin señales relevantes hoy.")
+    L += S.seccion_md(sel, {f['ticker']: f['nombre'] for f in filas})
     L += K.seccion_md(carteras)
     for grupo in ["Índices", "IA", "Rezagadas"]:
         L += ["", f"## {grupo}", "",
@@ -265,17 +267,19 @@ def main():
     escribir_csv(ruta_eval, evals, CAMPOS_EVAL)
 
     carteras = K.actualizar(filas, hoy, DATA)
+    sel = S.calcular(filas, hoy, DATA)
 
     salida = {"fecha": hoy, "version_modelo": C.VERSION_MODELO, "demo": args.demo,
               "activos": [{k: limpiar(v) for k, v in f.items()} for f in filas],
               "senales": sen, "previsiones_nuevas": nuevas,
               "evaluadas_hoy": len(cerradas),
-              "carteras": carteras}
+              "carteras": carteras,
+              "seleccion": sel}
     for nombre in (f"{hoy}.json", "latest.json"):
         with open(os.path.join(DATA, nombre), "w", encoding="utf-8") as fh:
             json.dump(salida, fh, ensure_ascii=False, indent=1)
     with open(os.path.join(RAIZ, "informe.md"), "w", encoding="utf-8") as fh:
-        fh.write(informe_md(hoy, filas, sen, cerradas, carteras))
+        fh.write(informe_md(hoy, filas, sen, cerradas, carteras, sel))
     ok = sum(1 for f in filas if f.get("estado") == "ok")
     print(f"Edgr {hoy}: {ok}/{len(filas)} activos, {len(sen)} señales, "
           f"{len(nuevas)} previsiones nuevas, {len(cerradas)} evaluadas.")
