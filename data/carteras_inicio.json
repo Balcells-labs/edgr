@@ -1,0 +1,158 @@
+{
+ "fecha_inicio": "2026-12-07",
+ "fecha_fin": "2027-01-07",
+ "fuente_precios": "data/2026-12-07.json (informe del 2026-12-07)",
+ "nota": "Compra única ficticia, sin aportaciones ni rebalanceo. Sin conversión de divisa.",
+ "carteras": {
+  "A": {
+   "nombre": "A · Igualitaria",
+   "capital": 510.0,
+   "regla": "30 € por inversión",
+   "posiciones": {
+    "VWCE.DE": {
+     "importe": 30.0,
+     "precio_inicio": 167.92
+    },
+    "^GSPC": {
+     "importe": 30.0,
+     "precio_inicio": 7297.0698
+    },
+    "^NDX": {
+     "importe": 30.0,
+     "precio_inicio": 26895.3906
+    },
+    "^SOX": {
+     "importe": 30.0,
+     "precio_inicio": 9362.4805
+    },
+    "ANT": {
+     "importe": 30.0,
+     "precio_inicio": 126.0
+    },
+    "AMZN": {
+     "importe": 30.0,
+     "precio_inicio": 254.52
+    },
+    "GOOGL": {
+     "importe": 30.0,
+     "precio_inicio": 285.39
+    },
+    "NVDA": {
+     "importe": 30.0,
+     "precio_inicio": 138.81
+    },
+    "TSM": {
+     "importe": 30.0,
+     "precio_inicio": 358.41
+    },
+    "ASML.AS": {
+     "importe": 30.0,
+     "precio_inicio": 1227.4
+    },
+    "CRWD": {
+     "importe": 30.0,
+     "precio_inicio": 267.31
+    },
+    "PANW": {
+     "importe": 30.0,
+     "precio_inicio": 466.61
+    },
+    "NET": {
+     "importe": 30.0,
+     "precio_inicio": 384.01
+    },
+    "MC.PA": {
+     "importe": 30.0,
+     "precio_inicio": 397.55
+    },
+    "LULU": {
+     "importe": 30.0,
+     "precio_inicio": 102.56
+    },
+    "MRL.MC": {
+     "importe": 30.0,
+     "precio_inicio": 11.68
+    },
+    "KRC": {
+     "importe": 30.0,
+     "precio_inicio": 34.11
+    }
+   }
+  },
+  "B": {
+   "nombre": "B · Por fiabilidad",
+   "capital": 510.0,
+   "regla": "peso = (1/volatilidad anual) / suma(1/volatilidad anual), volatilidad del 2026-12-07",
+   "posiciones": {
+    "VWCE.DE": {
+     "importe": 63.9968,
+     "precio_inicio": 167.92
+    },
+    "^GSPC": {
+     "importe": 57.7789,
+     "precio_inicio": 7297.0698
+    },
+    "^NDX": {
+     "importe": 37.0796,
+     "precio_inicio": 26895.3906
+    },
+    "^SOX": {
+     "importe": 17.2479,
+     "precio_inicio": 9362.4805
+    },
+    "ANT": {
+     "importe": 9.9814,
+     "precio_inicio": 126.0
+    },
+    "AMZN": {
+     "importe": 32.9303,
+     "precio_inicio": 254.52
+    },
+    "GOOGL": {
+     "importe": 27.4611,
+     "precio_inicio": 285.39
+    },
+    "NVDA": {
+     "importe": 15.1093,
+     "precio_inicio": 138.81
+    },
+    "TSM": {
+     "importe": 20.0595,
+     "precio_inicio": 358.41
+    },
+    "ASML.AS": {
+     "importe": 22.1564,
+     "precio_inicio": 1227.4
+    },
+    "CRWD": {
+     "importe": 17.1159,
+     "precio_inicio": 267.31
+    },
+    "PANW": {
+     "importe": 17.148,
+     "precio_inicio": 466.61
+    },
+    "NET": {
+     "importe": 15.1111,
+     "precio_inicio": 384.01
+    },
+    "MC.PA": {
+     "importe": 52.1579,
+     "precio_inicio": 397.55
+    },
+    "LULU": {
+     "importe": 27.0365,
+     "precio_inicio": 102.56
+    },
+    "MRL.MC": {
+     "importe": 40.3643,
+     "precio_inicio": 11.68
+    },
+    "KRC": {
+     "importe": 37.2652,
+     "precio_inicio": 34.11
+    }
+   }
+  }
+ }
+}
