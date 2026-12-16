@@ -15,69 +15,45 @@
  "elegidas": [
   "ASML.AS",
   "TSM",
-  "MRL.MC"
+  "AMZN"
  ],
- "aciertos_prevision": 3,
+ "aciertos_prevision": 2,
  "clasificacion": [
   {
    "ticker": "ASML.AS",
    "nombre": "ASML",
    "motivo": "",
-   "momentum": 0.5411655016240804,
-   "rel_1m": 0.03596010466174826,
-   "volatilidad": 0.5115892315377222,
-   "descuento": 0.292616769740785,
+   "momentum": 0.380163618027175,
+   "rel_1m": 0.035667546861798294,
+   "volatilidad": 0.5116491653518452,
+   "descuento": 0.28597739360284036,
    "fiabilidad": 1.0,
-   "n_fiabilidad": 1,
-   "puntos": 77.3
+   "n_fiabilidad": 3,
+   "puntos": 79.6
   },
   {
    "ticker": "TSM",
    "nombre": "TSMC (ADR)",
    "motivo": "",
-   "momentum": 0.34058803781907265,
-   "rel_1m": -0.07172755052217261,
-   "volatilidad": 0.5890572841422607,
-   "descuento": 0.3326337003591784,
+   "momentum": 0.3080781247135045,
+   "rel_1m": -0.07180141111726401,
+   "volatilidad": 0.5904452363285412,
+   "descuento": 0.3205955307467456,
    "fiabilidad": 1.0,
-   "n_fiabilidad": 1,
-   "puntos": 61.6
-  },
-  {
-   "ticker": "MRL.MC",
-   "nombre": "Merlin Properties",
-   "motivo": "",
-   "momentum": -0.014169592251017993,
-   "rel_1m": 0.000668381672891849,
-   "volatilidad": 0.26111904186200463,
-   "descuento": 0.2799999827414057,
-   "fiabilidad": 1.0,
-   "n_fiabilidad": 1,
-   "puntos": 58.3
+   "n_fiabilidad": 3,
+   "puntos": 62.0
   },
   {
    "ticker": "AMZN",
    "nombre": "Amazon",
    "motivo": "",
-   "momentum": 0.16136878521405573,
-   "rel_1m": 0.026329308488395986,
-   "volatilidad": 0.35218355959334674,
-   "descuento": 0.10823178446392823,
+   "momentum": 0.1582187821341201,
+   "rel_1m": 0.007411752237755143,
+   "volatilidad": 0.3502396160447064,
+   "descuento": 0.12595942285865758,
    "fiabilidad": 1.0,
-   "n_fiabilidad": 1,
-   "puntos": 47.7
-  },
-  {
-   "ticker": "KRC",
-   "nombre": "Kilroy Realty",
-   "motivo": "",
-   "momentum": -0.05892560148848136,
-   "rel_1m": 0.03337079861925296,
-   "volatilidad": 0.3127325677404404,
-   "descuento": 0.14875235485741922,
-   "fiabilidad": 1.0,
-   "n_fiabilidad": 1,
-   "puntos": 39.7
+   "n_fiabilidad": 3,
+   "puntos": 40.0
   }
  ],
  "descartadas": [
@@ -85,78 +61,100 @@
    "ticker": "GOOGL",
    "nombre": "Alphabet (A)",
    "motivo": "tendencia",
-   "momentum": -0.04208599197273488,
-   "rel_1m": -0.027534913170583764,
-   "volatilidad": 0.41862765944037283,
-   "descuento": 0.33652923506917154,
-   "fiabilidad": 1.0,
-   "n_fiabilidad": 1
+   "momentum": -0.07769806800263768,
+   "rel_1m": -0.02837693366923255,
+   "volatilidad": 0.4179079045587953,
+   "descuento": 0.3457113670627461,
+   "fiabilidad": 0.6666666666666666,
+   "n_fiabilidad": 3
   },
   {
    "ticker": "NVDA",
    "nombre": "NVIDIA",
    "motivo": "tendencia",
-   "momentum": -0.07931854971890717,
-   "rel_1m": -0.12623389844780153,
-   "volatilidad": 0.7818233491901825,
-   "descuento": 0.4824545315282269,
+   "momentum": -0.11222772796884528,
+   "rel_1m": -0.18993944766032123,
+   "volatilidad": 0.7802001410667564,
+   "descuento": 0.5002914944562392,
    "fiabilidad": 1.0,
-   "n_fiabilidad": 1
+   "n_fiabilidad": 3
   },
   {
    "ticker": "CRWD",
    "nombre": "CrowdStrike",
    "motivo": "volatilidad",
-   "momentum": 0.7762579679379444,
-   "rel_1m": 0.06826956114709415,
-   "volatilidad": 0.6675116604800051,
-   "descuento": 0.18475217571542202,
-   "fiabilidad": 0.0,
-   "n_fiabilidad": 1
+   "momentum": 0.8315794297488133,
+   "rel_1m": 0.09233746988209013,
+   "volatilidad": 0.667954796949848,
+   "descuento": 0.16110230995074903,
+   "fiabilidad": 0.6666666666666666,
+   "n_fiabilidad": 3
   },
   {
    "ticker": "PANW",
    "nombre": "Palo Alto Networks",
    "motivo": "volatilidad",
-   "momentum": 0.6949989631622406,
-   "rel_1m": 0.41235084051524895,
-   "volatilidad": 0.6462184287180008,
-   "descuento": 0.08698601545914797,
+   "momentum": 0.7005056382324104,
+   "rel_1m": 0.46576667404315,
+   "volatilidad": 0.6485007968657018,
+   "descuento": 0.046263045971933536,
    "fiabilidad": 1.0,
-   "n_fiabilidad": 1
+   "n_fiabilidad": 3
   },
   {
    "ticker": "NET",
    "nombre": "Cloudflare (A)",
    "motivo": "volatilidad",
-   "momentum": 0.5316181999236731,
-   "rel_1m": 0.05742337052558244,
-   "volatilidad": 0.7745403690124649,
-   "descuento": 0.18871904215448487,
-   "fiabilidad": 0.0,
-   "n_fiabilidad": 1
+   "momentum": 0.4925775337716105,
+   "rel_1m": 0.21840894729221094,
+   "volatilidad": 0.7971308950440849,
+   "descuento": 0.10234112994745392,
+   "fiabilidad": 0.6666666666666666,
+   "n_fiabilidad": 3
   },
   {
    "ticker": "MC.PA",
    "nombre": "LVMH",
    "motivo": "tendencia",
-   "momentum": -0.3509122914074685,
-   "rel_1m": -0.01202926193878373,
-   "volatilidad": 0.2181223682652873,
-   "descuento": 0.3985492287357548,
+   "momentum": -0.367724716510927,
+   "rel_1m": -0.05521294704800406,
+   "volatilidad": 0.22976061658943556,
+   "descuento": 0.4346631057042859,
    "fiabilidad": 0.0,
-   "n_fiabilidad": 1
+   "n_fiabilidad": 3
   },
   {
    "ticker": "LULU",
    "nombre": "Lululemon",
    "motivo": "tendencia",
-   "momentum": -0.4414202333947759,
-   "rel_1m": -0.015786633553313667,
-   "volatilidad": 0.45097026276610347,
-   "descuento": 0.5665184374909881,
-   "fiabilidad": 0.0,
-   "n_fiabilidad": 1
+   "momentum": -0.4887779217763838,
+   "rel_1m": -0.07857430309069069,
+   "volatilidad": 0.44745716505352934,
+   "descuento": 0.5819900137914344,
+   "fiabilidad": 0.3333333333333333,
+   "n_fiabilidad": 3
+  },
+  {
+   "ticker": "MRL.MC",
+   "nombre": "Merlin Properties",
+   "motivo": "tendencia",
+   "momentum": -0.05769325577687101,
+   "rel_1m": -0.037756745116843904,
+   "volatilidad": 0.2682994978526954,
+   "descuento": 0.3097306851828372,
+   "fiabilidad": 0.6666666666666666,
+   "n_fiabilidad": 3
+  },
+  {
+   "ticker": "KRC",
+   "nombre": "Kilroy Realty",
+   "motivo": "tendencia",
+   "momentum": -0.03582088885359547,
+   "rel_1m": -0.03004382594193855,
+   "volatilidad": 0.31645666882234924,
+   "descuento": 0.17640215583011754,
+   "fiabilidad": 1.0,
+   "n_fiabilidad": 3
   }
  ]
 }
