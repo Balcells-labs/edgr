@@ -1,4 +1,4 @@
-# Edgr · informe del 2026-12-17
+# Edgr · informe del 2026-12-18
 
 Modelo v0.1. Previsiones: rango con un 80% de confianza.
 
@@ -6,68 +6,67 @@ Modelo v0.1. Previsiones: rango con un 80% de confianza.
 
 | # | Activo | Señal | Detalle | Prioridad |
 |---|---|---|---|---|
-| 1 | Lululemon | caída fuerte desde máximo | está un -58% por debajo de su máximo del último año | 1.45 |
-| 2 | NVIDIA | caída fuerte desde máximo | está un -48% por debajo de su máximo del último año | 1.21 |
-| 3 | LVMH | caída fuerte desde máximo | está un -43% por debajo de su máximo del último año | 1.08 |
-| 4 | Merlin Properties | movimiento fuerte | sube +3.7% en un día (2.1 veces su movimiento normal) | 1.07 |
-| 5 | Semiconductores (SOX) | caída fuerte desde máximo | está un -36% por debajo de su máximo del último año | 0.90 |
-| 6 | Alphabet (A) | caída fuerte desde máximo | está un -34% por debajo de su máximo del último año | 0.84 |
-| 7 | TSMC (ADR) | caída fuerte desde máximo | está un -31% por debajo de su máximo del último año | 0.78 |
-| 8 | Merlin Properties | caída fuerte desde máximo | está un -28% por debajo de su máximo del último año | 0.71 |
+| 1 | Lululemon | caída fuerte desde máximo | está un -57% por debajo de su máximo del último año | 1.43 |
+| 2 | S&P 500 | movimiento fuerte | sube +3.2% en un día (2.3 veces su movimiento normal) | 1.15 |
+| 3 | NVIDIA | movimiento fuerte | sube +11.8% en un día (2.3 veces su movimiento normal) | 1.14 |
+| 4 | NVIDIA | caída fuerte desde máximo | está un -42% por debajo de su máximo del último año | 1.06 |
+| 5 | LVMH | caída fuerte desde máximo | está un -42% por debajo de su máximo del último año | 1.05 |
+| 6 | Nasdaq-100 | movimiento fuerte | sube +4.4% en un día (2.1 veces su movimiento normal) | 1.04 |
+| 7 | Semiconductores (SOX) | caída fuerte desde máximo | está un -30% por debajo de su máximo del último año | 0.76 |
+| 8 | Alphabet (A) | caída fuerte desde máximo | está un -30% por debajo de su máximo del último año | 0.76 |
 
 ## Selección para invertir · provisional (la definitiva sale el 2027-01-07)
 
-Previsión registrada el 2026-12-07: ASML, TSMC (ADR), Merlin Properties. Coinciden hoy: 2 de 3.
+Previsión registrada el 2026-12-07: ASML, TSMC (ADR), Merlin Properties. Coinciden hoy: 1 de 3.
 
 | # | Empresa | Puntos | Momentum 12-1 | Volatilidad | Desde máximo | Fiabilidad Edgr | Entra |
 |---|---|---|---|---|---|---|---|
-| 1 | ASML | 76 | +41.6% | 52% | -25.1% | 100% (4) | ✅ |
-| 2 | TSMC (ADR) | 58 | +30.8% | 59% | -31.2% | 100% (3) | ✅ |
-| 3 | Amazon | 40 | +15.8% | 35% | -11.9% | 100% (3) | ✅ |
+| 1 | ASML | 60 | +43.5% | 52% | -23.7% | 83% (6) | ✅ |
+| 2 | Amazon | 40 | +15.9% | 36% | -8.7% | 100% (4) | ✅ |
 
-No pasan los filtros: Alphabet (A) (tendencia); NVIDIA (tendencia); CrowdStrike (volatilidad); Palo Alto Networks (volatilidad); Cloudflare (A) (volatilidad); LVMH (tendencia); Lululemon (tendencia); Merlin Properties (tendencia); Kilroy Realty (tendencia).
+No pasan los filtros: Alphabet (A) (tendencia); NVIDIA (tendencia); TSMC (ADR) (volatilidad); CrowdStrike (volatilidad); Palo Alto Networks (volatilidad); Cloudflare (A) (volatilidad); LVMH (tendencia); Lululemon (tendencia); Merlin Properties (tendencia); Kilroy Realty (tendencia).
 
 ## Carteras ficticias (prueba del 2026-12-07 al 2027-01-07)
 
 | Cartera | Invertido | Valor hoy | Rentabilidad | Peor caída | Mejor posición | Peor posición |
 |---|---|---|---|---|---|---|
-| A · Igualitaria | 510 € | 485.90 € | -4.73% | -6.22% | ASML +4.8% | CrowdStrike -12.0% |
-| B · Por fiabilidad | 510 € | 485.76 € | -4.75% | -6.11% | ASML +4.8% | CrowdStrike -12.0% |
+| A · Igualitaria | 510 € | 505.27 € | -0.93% | -6.22% | Anthropic +9.1% | Lululemon -9.9% |
+| B · Por fiabilidad | 510 € | 501.47 € | -1.67% | -6.11% | Anthropic +9.1% | Lululemon -9.9% |
 
 ## Índices
 
 | Activo | Precio | 1 día | 1 semana | 1 mes | vs. índice (1 m) | Momentum 12-1 | Volatilidad | Desde máximo |
 |---|---|---|---|---|---|---|---|---|
-| FTSE All-World (VWCE) | 164.86 | +2.0% | -0.2% | -0.3% | — | +16.6% | 19% | -5.0% |
-| S&P 500 | 6,974.08 | +1.2% | -3.9% | -6.0% | — | +8.8% | 21% | -10.8% |
-| Nasdaq-100 | 26,252.68 | +2.0% | -2.2% | -3.5% | — | +8.5% | 32% | -15.9% |
-| Semiconductores (SOX) | 9,369.93 | +6.0% | +1.5% | -2.5% | — | +37.5% | 69% | -36.0% |
+| FTSE All-World (VWCE) | 166.86 | +0.2% | +1.1% | +1.2% | — | +14.9% | 19% | -3.9% |
+| S&P 500 | 7,196.60 | +3.2% | +2.1% | -2.0% | — | +7.9% | 22% | -8.0% |
+| Nasdaq-100 | 27,406.29 | +4.4% | +5.5% | +1.5% | — | +7.4% | 33% | -12.2% |
+| Semiconductores (SOX) | 10,180.03 | +8.6% | +15.7% | +5.6% | — | +38.6% | 71% | -30.4% |
 
 ## IA
 
 | Activo | Precio | 1 día | 1 semana | 1 mes | vs. índice (1 m) | Momentum 12-1 | Volatilidad | Desde máximo |
 |---|---|---|---|---|---|---|---|---|
-| Anthropic | 131.40 | +1.7% | +10.9% | — | — | — | 96% | +0.0% |
-| Amazon | 250.29 | -0.2% | -2.8% | -2.9% | +0.6% | +15.8% | 35% | -11.9% |
-| Alphabet (A) | 266.00 | +1.3% | -5.9% | -6.2% | -2.7% | -7.8% | 42% | -33.8% |
-| NVIDIA | 123.28 | +3.4% | -7.2% | -20.9% | -18.4% | -11.2% | 78% | -48.4% |
-| TSMC (ADR) | 333.40 | +5.0% | -2.0% | -10.4% | -7.9% | +30.8% | 59% | -31.2% |
-| ASML | 1,286.80 | +5.0% | +8.6% | +2.1% | +4.6% | +41.6% | 52% | -25.1% |
-| CrowdStrike | 235.13 | +1.5% | -4.6% | +5.3% | +8.8% | +83.2% | 67% | -15.7% |
-| Palo Alto Networks | 455.27 | +3.6% | -0.1% | +44.0% | +47.5% | +70.1% | 65% | -3.4% |
-| Cloudflare (A) | 348.51 | +1.4% | -0.3% | +18.7% | +22.2% | +49.3% | 80% | -9.2% |
+| Anthropic | 137.50 | +4.6% | +18.3% | — | — | — | 94% | +0.0% |
+| Amazon | 259.43 | +3.7% | +3.8% | +0.6% | -0.9% | +15.9% | 36% | -8.7% |
+| Alphabet (A) | 279.92 | +5.2% | +2.9% | -0.0% | -1.5% | -8.4% | 43% | -30.3% |
+| NVIDIA | 137.77 | +11.8% | +9.7% | -11.2% | -16.8% | -12.3% | 82% | -42.3% |
+| TSMC (ADR) | 357.07 | +7.1% | +10.1% | -0.4% | -6.0% | +26.4% | 61% | -26.3% |
+| ASML | 1,310.60 | +0.9% | +7.9% | +1.7% | -3.8% | +43.5% | 52% | -23.7% |
+| CrowdStrike | 241.10 | +2.5% | +2.8% | +9.8% | +8.3% | +79.8% | 67% | -13.5% |
+| Palo Alto Networks | 465.99 | +2.4% | +6.1% | +50.7% | +49.2% | +65.3% | 65% | -1.1% |
+| Cloudflare (A) | 366.05 | +5.0% | +10.6% | +28.5% | +27.0% | +44.2% | 80% | -4.7% |
 
 ## Rezagadas
 
 | Activo | Precio | 1 día | 1 semana | 1 mes | vs. índice (1 m) | Momentum 12-1 | Volatilidad | Desde máximo |
 |---|---|---|---|---|---|---|---|---|
-| LVMH | 359.70 | +0.6% | -7.0% | -6.0% | -5.7% | -37.2% | 23% | -43.2% |
-| Lululemon | 90.50 | +0.0% | -9.2% | -14.2% | -8.2% | -48.9% | 45% | -58.1% |
-| Merlin Properties | 11.08 | +3.7% | -2.1% | -1.3% | -1.0% | -6.8% | 28% | -28.4% |
-| Kilroy Realty | 32.69 | -2.3% | -5.2% | -9.7% | -3.8% | -3.6% | 32% | -17.8% |
+| LVMH | 366.00 | +0.8% | -5.7% | -5.3% | -6.5% | -36.5% | 23% | -42.2% |
+| Lululemon | 92.37 | +2.1% | -1.9% | -11.3% | -9.3% | -49.6% | 45% | -57.2% |
+| Merlin Properties | 11.17 | +0.6% | -0.1% | +0.3% | -0.9% | -7.5% | 28% | -27.8% |
+| Kilroy Realty | 33.31 | +1.9% | -0.9% | -6.9% | -4.9% | -4.0% | 32% | -16.2% |
 
 ## Cómo va Edgr (previsiones ya vencidas)
 
-- Evaluadas: 55 (hoy: 4)
-- Cobertura del rango: 75% (objetivo: 80%, hipótesis H1)
-- Acierto de dirección: 42% en 52 previsiones (hipótesis H2)
+- Evaluadas: 76 (hoy: 21)
+- Cobertura del rango: 76% (objetivo: 80%, hipótesis H1)
+- Acierto de dirección: 56% en 72 previsiones (hipótesis H2)
