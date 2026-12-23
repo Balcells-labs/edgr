@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "definitiva": false,
  "criterios_con_datos": [
   "momentum",
@@ -13,24 +13,12 @@
   "MRL.MC"
  ],
  "elegidas": [
-  "ASML.AS",
   "AMZN",
+  "ASML.AS",
   "GOOGL"
  ],
  "aciertos_prevision": 1,
  "clasificacion": [
-  {
-   "ticker": "ASML.AS",
-   "nombre": "ASML",
-   "motivo": "",
-   "momentum": 0.41152593499933166,
-   "rel_1m": -0.0927030607771071,
-   "volatilidad": 0.5284525180205705,
-   "descuento": 0.27223276384853334,
-   "fiabilidad": 0.8333333333333334,
-   "n_fiabilidad": 6,
-   "puntos": 59.5
-  },
   {
    "ticker": "AMZN",
    "nombre": "Amazon",
@@ -41,19 +29,31 @@
    "descuento": 0.050700635354898216,
    "fiabilidad": 1.0,
    "n_fiabilidad": 6,
-   "puntos": 58.2
+   "puntos": 62.5
+  },
+  {
+   "ticker": "ASML.AS",
+   "nombre": "ASML",
+   "motivo": "",
+   "momentum": 0.31591665628043986,
+   "rel_1m": -0.02698644564880981,
+   "volatilidad": 0.5268233986515692,
+   "descuento": 0.2668746396434505,
+   "fiabilidad": 0.8571428571428571,
+   "n_fiabilidad": 7,
+   "puntos": 61.2
   },
   {
    "ticker": "GOOGL",
    "nombre": "Alphabet (A)",
    "motivo": "",
-   "momentum": -0.09677168708944961,
+   "momentum": -0.09677177847100937,
    "rel_1m": 0.012928671063623165,
    "volatilidad": 0.43611961667708704,
    "descuento": 0.27786982922633496,
    "fiabilidad": 0.8333333333333334,
    "n_fiabilidad": 6,
-   "puntos": 33.5
+   "puntos": 33.4
   }
  ],
  "descartadas": [
@@ -116,12 +116,12 @@
    "ticker": "MC.PA",
    "nombre": "LVMH",
    "motivo": "tendencia",
-   "momentum": -0.37596368658474366,
-   "rel_1m": -0.0631657344586044,
-   "volatilidad": 0.2321455884551566,
-   "descuento": 0.41696178435006814,
-   "fiabilidad": 0.0,
-   "n_fiabilidad": 6
+   "momentum": -0.3725386089131333,
+   "rel_1m": -0.11172820785157589,
+   "volatilidad": 0.23417732920292045,
+   "descuento": 0.4112720549663599,
+   "fiabilidad": 0.14285714285714285,
+   "n_fiabilidad": 7
   },
   {
    "ticker": "LULU",
@@ -138,18 +138,18 @@
    "ticker": "MRL.MC",
    "nombre": "Merlin Properties",
    "motivo": "tendencia",
-   "momentum": -0.07599240197253876,
-   "rel_1m": -0.02356745094207735,
-   "volatilidad": 0.2742203748170738,
-   "descuento": 0.2754757655126564,
-   "fiabilidad": 0.8333333333333334,
-   "n_fiabilidad": 6
+   "momentum": -0.0967117060691347,
+   "rel_1m": -0.027911860183087667,
+   "volatilidad": 0.2762314230823937,
+   "descuento": 0.2593177763953096,
+   "fiabilidad": 0.7142857142857143,
+   "n_fiabilidad": 7
   },
   {
    "ticker": "KRC",
    "nombre": "Kilroy Realty",
    "motivo": "tendencia",
-   "momentum": -0.017740484035496995,
+   "momentum": -0.017740380299614,
    "rel_1m": -0.07347827091840564,
    "volatilidad": 0.3189247173784637,
    "descuento": 0.1517700450432734,
