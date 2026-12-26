@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "definitiva": false,
  "criterios_con_datos": [
   "momentum",
@@ -70,7 +70,7 @@
    "ticker": "TSM",
    "nombre": "TSMC (ADR)",
    "motivo": "volatilidad",
-   "momentum": 0.1852017554231491,
+   "momentum": 0.18520187856645687,
    "rel_1m": -0.10313050828217041,
    "volatilidad": 0.6104454454866223,
    "descuento": 0.28119782172756114,
@@ -149,7 +149,7 @@
    "motivo": "tendencia",
    "momentum": -0.003959955838549911,
    "rel_1m": -0.060130650939700714,
-   "volatilidad": 0.3173310256551381,
+   "volatilidad": 0.31733102565513815,
    "descuento": 0.14246544434401576,
    "fiabilidad": 1.0,
    "n_fiabilidad": 8

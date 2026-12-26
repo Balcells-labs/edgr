@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "version_modelo": "0.1",
  "demo": false,
  "activos": [
@@ -193,7 +193,7 @@
    "var_1d": -0.004973619327130363,
    "var_1s": -0.025093180017554895,
    "var_1m": -1.700700846540837e-05,
-   "momentum_12_1": 0.1852017554231491,
+   "momentum_12_1": 0.18520187856645687,
    "volumen_z": -2.2977189292281444,
    "vol_diaria": 0.038454448517372355,
    "vol_anual": 0.6104454454866223,
@@ -371,11 +371,11 @@
    "var_1m": -0.02821321385471076,
    "momentum_12_1": -0.003959955838549911,
    "volumen_z": -1.275602142205887,
-   "vol_diaria": 0.019989975646870304,
-   "vol_anual": 0.3173310256551381,
+   "vol_diaria": 0.019989975646870307,
+   "vol_anual": 0.31733102565513815,
    "caida_maximo": -0.14246544434401576,
    "rent_relativa_1m": -0.060130650939700714,
-   "mov_sigmas": 0.6087941026228475
+   "mov_sigmas": 0.6087941026228474
   }
  ],
  "senales": [
@@ -452,7 +452,7 @@
  ],
  "previsiones_nuevas": [
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "VWCE.DE",
    "nombre": "FTSE All-World (VWCE)",
    "horizonte": "1s",
@@ -466,7 +466,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "VWCE.DE",
    "nombre": "FTSE All-World (VWCE)",
    "horizonte": "1m",
@@ -480,7 +480,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "^GSPC",
    "nombre": "S&P 500",
    "horizonte": "1s",
@@ -494,7 +494,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "^GSPC",
    "nombre": "S&P 500",
    "horizonte": "1m",
@@ -508,7 +508,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "^NDX",
    "nombre": "Nasdaq-100",
    "horizonte": "1s",
@@ -522,7 +522,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "^NDX",
    "nombre": "Nasdaq-100",
    "horizonte": "1m",
@@ -536,7 +536,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "^SOX",
    "nombre": "Semiconductores (SOX)",
    "horizonte": "1s",
@@ -550,7 +550,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "^SOX",
    "nombre": "Semiconductores (SOX)",
    "horizonte": "1m",
@@ -564,7 +564,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "ANT",
    "nombre": "Anthropic",
    "horizonte": "1s",
@@ -578,7 +578,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "ANT",
    "nombre": "Anthropic",
    "horizonte": "1m",
@@ -592,7 +592,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "AMZN",
    "nombre": "Amazon",
    "horizonte": "1s",
@@ -606,7 +606,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "AMZN",
    "nombre": "Amazon",
    "horizonte": "1m",
@@ -620,7 +620,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "GOOGL",
    "nombre": "Alphabet (A)",
    "horizonte": "1s",
@@ -634,7 +634,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "GOOGL",
    "nombre": "Alphabet (A)",
    "horizonte": "1m",
@@ -648,7 +648,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "NVDA",
    "nombre": "NVIDIA",
    "horizonte": "1s",
@@ -662,7 +662,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "NVDA",
    "nombre": "NVIDIA",
    "horizonte": "1m",
@@ -676,7 +676,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "TSM",
    "nombre": "TSMC (ADR)",
    "horizonte": "1s",
@@ -690,7 +690,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "TSM",
    "nombre": "TSMC (ADR)",
    "horizonte": "1m",
@@ -704,7 +704,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "ASML.AS",
    "nombre": "ASML",
    "horizonte": "1s",
@@ -718,7 +718,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "ASML.AS",
    "nombre": "ASML",
    "horizonte": "1m",
@@ -732,7 +732,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "CRWD",
    "nombre": "CrowdStrike",
    "horizonte": "1s",
@@ -746,7 +746,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "CRWD",
    "nombre": "CrowdStrike",
    "horizonte": "1m",
@@ -760,7 +760,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "PANW",
    "nombre": "Palo Alto Networks",
    "horizonte": "1s",
@@ -774,7 +774,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "PANW",
    "nombre": "Palo Alto Networks",
    "horizonte": "1m",
@@ -788,7 +788,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "NET",
    "nombre": "Cloudflare (A)",
    "horizonte": "1s",
@@ -802,7 +802,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "NET",
    "nombre": "Cloudflare (A)",
    "horizonte": "1m",
@@ -816,7 +816,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "MC.PA",
    "nombre": "LVMH",
    "horizonte": "1s",
@@ -830,7 +830,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "MC.PA",
    "nombre": "LVMH",
    "horizonte": "1m",
@@ -844,7 +844,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "LULU",
    "nombre": "Lululemon",
    "horizonte": "1s",
@@ -858,7 +858,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "LULU",
    "nombre": "Lululemon",
    "horizonte": "1m",
@@ -872,7 +872,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "MRL.MC",
    "nombre": "Merlin Properties",
    "horizonte": "1s",
@@ -886,7 +886,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "MRL.MC",
    "nombre": "Merlin Properties",
    "horizonte": "1m",
@@ -900,7 +900,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "KRC",
    "nombre": "Kilroy Realty",
    "horizonte": "1s",
@@ -914,7 +914,7 @@
    "estado": "abierta"
   },
   {
-   "fecha_prevision": "2026-12-25",
+   "fecha_prevision": "2026-12-26",
    "ticker": "KRC",
    "nombre": "Kilroy Realty",
    "horizonte": "1m",
@@ -928,7 +928,7 @@
    "estado": "abierta"
   }
  ],
- "evaluadas_hoy": 13,
+ "evaluadas_hoy": 0,
  "carteras": {
   "inicio": "2026-12-07",
   "fin": "2027-01-07",
@@ -976,7 +976,7 @@
   ]
  },
  "seleccion": {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "definitiva": false,
   "criterios_con_datos": [
    "momentum",
@@ -1047,7 +1047,7 @@
     "ticker": "TSM",
     "nombre": "TSMC (ADR)",
     "motivo": "volatilidad",
-    "momentum": 0.1852017554231491,
+    "momentum": 0.18520187856645687,
     "rel_1m": -0.10313050828217041,
     "volatilidad": 0.6104454454866223,
     "descuento": 0.28119782172756114,
@@ -1126,7 +1126,7 @@
     "motivo": "tendencia",
     "momentum": -0.003959955838549911,
     "rel_1m": -0.060130650939700714,
-    "volatilidad": 0.3173310256551381,
+    "volatilidad": 0.31733102565513815,
     "descuento": 0.14246544434401576,
     "fiabilidad": 1.0,
     "n_fiabilidad": 8
