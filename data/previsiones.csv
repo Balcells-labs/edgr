@@ -169,6 +169,9 @@ fecha_prevision,ticker,nombre,horizonte,sesiones,precio_base,minimo,maximo,confi
 2026-12-19,LULU,Lululemon,1s,5,90.66,83.6607,98.2448,0.8,baja,0.1,cerrada
 2026-12-19,MRL.MC,Merlin Properties,1s,5,11.17,10.6193,11.7493,0.8,baja,0.1,cerrada
 2026-12-19,KRC,Kilroy Realty,1s,5,33.43,31.562,35.4086,0.8,sube,0.1,cerrada
+2026-12-22,ASML.AS,ASML,1s,5,1249.6,1135.8993,1374.6819,0.8,sube,0.1,cerrada
+2026-12-22,MC.PA,LVMH,1s,5,368.9,353.7596,384.6884,0.8,baja,0.1,cerrada
+2026-12-22,MRL.MC,Merlin Properties,1s,5,11.21,10.6686,11.7789,0.8,baja,0.1,cerrada
 2026-12-07,VWCE.DE,FTSE All-World (VWCE),1m,21,167.12,156.2352,178.7631,0.8,sube,0.1,abierta
 2026-12-07,^GSPC,S&P 500,1m,21,7297.0698,6775.1146,7859.2364,0.8,sube,0.1,abierta
 2026-12-07,^NDX,Nasdaq-100,1m,21,26895.3906,23958.1302,30192.7583,0.8,sube,0.1,abierta
@@ -357,7 +360,6 @@ fecha_prevision,ticker,nombre,horizonte,sesiones,precio_base,minimo,maximo,confi
 2026-12-22,NVDA,NVIDIA,1m,21,141.44,104.4408,191.5466,0.8,baja,0.1,abierta
 2026-12-22,TSM,TSMC (ADR),1s,5,358.04,320.7975,399.6061,0.8,sube,0.1,abierta
 2026-12-22,TSM,TSMC (ADR),1m,21,358.04,285.8739,448.4238,0.8,sube,0.1,abierta
-2026-12-22,ASML.AS,ASML,1s,5,1249.6,1135.8993,1374.6819,0.8,sube,0.1,abierta
 2026-12-22,ASML.AS,ASML,1m,21,1249.6,1027.6905,1519.4265,0.8,sube,0.1,abierta
 2026-12-22,CRWD,CrowdStrike,1s,5,256.12,226.9548,289.0332,0.8,sube,0.1,abierta
 2026-12-22,CRWD,CrowdStrike,1m,21,256.12,199.9134,328.1293,0.8,sube,0.1,abierta
@@ -365,11 +367,9 @@ fecha_prevision,ticker,nombre,horizonte,sesiones,precio_base,minimo,maximo,confi
 2026-12-22,PANW,Palo Alto Networks,1m,21,493.26,387.4803,627.917,0.8,sube,0.1,abierta
 2026-12-22,NET,Cloudflare (A),1s,5,398.0,344.8751,459.3084,0.8,sube,0.1,abierta
 2026-12-22,NET,Cloudflare (A),1m,21,398.0,296.734,533.8248,0.8,sube,0.1,abierta
-2026-12-22,MC.PA,LVMH,1s,5,368.9,353.7596,384.6884,0.8,baja,0.1,abierta
 2026-12-22,MC.PA,LVMH,1m,21,368.9,338.5391,401.9837,0.8,baja,0.1,abierta
 2026-12-22,LULU,Lululemon,1s,5,89.94,83.0393,97.4142,0.8,baja,0.1,abierta
 2026-12-22,LULU,Lululemon,1m,21,89.94,76.3664,105.9263,0.8,baja,0.1,abierta
-2026-12-22,MRL.MC,Merlin Properties,1s,5,11.21,10.6686,11.7789,0.8,baja,0.1,abierta
 2026-12-22,MRL.MC,Merlin Properties,1m,21,11.21,10.1285,12.407,0.8,baja,0.1,abierta
 2026-12-22,KRC,Kilroy Realty,1s,5,33.73,31.8429,35.729,0.8,baja,0.1,abierta
 2026-12-22,KRC,Kilroy Realty,1m,21,33.73,29.976,37.9542,0.8,baja,0.1,abierta
@@ -543,3 +543,37 @@ fecha_prevision,ticker,nombre,horizonte,sesiones,precio_base,minimo,maximo,confi
 2026-12-29,MRL.MC,Merlin Properties,1m,21,11.59,10.4798,12.8178,0.8,baja,0.1,abierta
 2026-12-29,KRC,Kilroy Realty,1s,5,34.105,32.2041,36.1181,0.8,sube,0.1,abierta
 2026-12-29,KRC,Kilroy Realty,1m,21,34.105,30.3231,38.3586,0.8,sube,0.1,abierta
+2026-12-30,VWCE.DE,FTSE All-World (VWCE),1s,5,173.14,167.0938,179.405,0.8,sube,0.1,abierta
+2026-12-30,VWCE.DE,FTSE All-World (VWCE),1m,21,173.14,160.9759,186.2233,0.8,sube,0.1,abierta
+2026-12-30,^GSPC,S&P 500,1s,5,7393.3999,7103.909,7694.6878,0.8,sube,0.1,abierta
+2026-12-30,^GSPC,S&P 500,1m,21,7393.3999,6812.301,8024.0674,0.8,sube,0.1,abierta
+2026-12-30,^NDX,Nasdaq-100,1s,5,27755.7695,26140.7142,29470.608,0.8,sube,0.1,abierta
+2026-12-30,^NDX,Nasdaq-100,1m,21,27755.7695,24546.8468,31384.1834,0.8,sube,0.1,abierta
+2026-12-30,^SOX,Semiconductores (SOX),1s,5,9634.7998,8483.6048,10942.2078,0.8,sube,0.1,abierta
+2026-12-30,^SOX,Semiconductores (SOX),1m,21,9634.7998,7423.1589,12505.3725,0.8,sube,0.1,abierta
+2026-12-30,ANT,Anthropic,1s,5,150.34,125.7933,179.6766,0.8,sin dato,0.1,abierta
+2026-12-30,ANT,Anthropic,1m,21,150.34,104.3319,216.6367,0.8,sin dato,0.1,abierta
+2026-12-30,AMZN,Amazon,1s,5,273.99,257.0525,292.0435,0.8,sube,0.1,abierta
+2026-12-30,AMZN,Amazon,1m,21,273.99,240.4032,312.2693,0.8,sube,0.1,abierta
+2026-12-30,GOOGL,Alphabet (A),1s,5,285.55,264.191,308.6359,0.8,baja,0.1,abierta
+2026-12-30,GOOGL,Alphabet (A),1m,21,285.55,243.4928,334.8715,0.8,baja,0.1,abierta
+2026-12-30,NVDA,NVIDIA,1s,5,140.11,120.6428,162.7184,0.8,baja,0.1,abierta
+2026-12-30,NVDA,NVIDIA,1m,21,140.11,103.1158,190.3764,0.8,baja,0.1,abierta
+2026-12-30,TSM,TSMC (ADR),1s,5,342.59,306.8631,382.4764,0.8,sube,0.1,abierta
+2026-12-30,TSM,TSMC (ADR),1m,21,342.59,273.371,429.3357,0.8,sube,0.1,abierta
+2026-12-30,ASML.AS,ASML,1s,5,1305.4,1188.051,1434.34,0.8,sube,0.1,abierta
+2026-12-30,ASML.AS,ASML,1m,21,1305.4,1076.2325,1583.3653,0.8,sube,0.1,abierta
+2026-12-30,CRWD,CrowdStrike,1s,5,263.13,233.638,296.3448,0.8,sube,0.1,abierta
+2026-12-30,CRWD,CrowdStrike,1m,21,263.13,206.2371,335.7175,0.8,sube,0.1,abierta
+2026-12-30,PANW,Palo Alto Networks,1s,5,507.71,452.7806,569.3032,0.8,sube,0.1,abierta
+2026-12-30,PANW,Palo Alto Networks,1m,21,507.71,401.5169,641.9891,0.8,sube,0.1,abierta
+2026-12-30,NET,Cloudflare (A),1s,5,397.54,344.5233,458.7151,0.8,sube,0.1,abierta
+2026-12-30,NET,Cloudflare (A),1m,21,397.54,296.4738,533.0592,0.8,sube,0.1,abierta
+2026-12-30,MC.PA,LVMH,1s,5,371.8,356.9076,387.3138,0.8,baja,0.1,abierta
+2026-12-30,MC.PA,LVMH,1m,21,371.8,341.9206,404.2905,0.8,baja,0.1,abierta
+2026-12-30,LULU,Lululemon,1s,5,97.78,90.1505,106.0552,0.8,baja,0.1,abierta
+2026-12-30,LULU,Lululemon,1m,21,97.78,82.7835,115.4932,0.8,baja,0.1,abierta
+2026-12-30,MRL.MC,Merlin Properties,1s,5,11.58,11.0249,12.1631,0.8,baja,0.1,abierta
+2026-12-30,MRL.MC,Merlin Properties,1m,21,11.58,10.4709,12.8066,0.8,baja,0.1,abierta
+2026-12-30,KRC,Kilroy Realty,1s,5,33.99,32.0928,35.9993,0.8,sube,0.1,abierta
+2026-12-30,KRC,Kilroy Realty,1m,21,33.99,30.2157,38.2357,0.8,sube,0.1,abierta
