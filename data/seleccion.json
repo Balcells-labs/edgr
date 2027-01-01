@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "definitiva": false,
  "criterios_con_datos": [
   "momentum",
@@ -23,7 +23,7 @@
    "nombre": "ASML",
    "motivo": "",
    "momentum": 0.16336714880344294,
-   "rel_1m": 0.05526826207892155,
+   "rel_1m": 0.11581440113576802,
    "volatilidad": 0.5157553096058188,
    "descuento": 0.2485873312322754,
    "fiabilidad": 0.9166666666666666,
@@ -34,12 +34,12 @@
    "ticker": "AMZN",
    "nombre": "Amazon",
    "motivo": "",
-   "momentum": 0.11492214447555194,
-   "rel_1m": 0.03253496275036727,
-   "volatilidad": 0.35357128101314267,
-   "descuento": 0.042884279793401925,
-   "fiabilidad": 0.8181818181818182,
-   "n_fiabilidad": 11,
+   "momentum": 0.12880063804351516,
+   "rel_1m": 0.038150863424568415,
+   "volatilidad": 0.3537990978484125,
+   "descuento": 0.04929230526562012,
+   "fiabilidad": 0.8333333333333334,
+   "n_fiabilidad": 12,
    "puntos": 25.0
   }
  ],
@@ -48,67 +48,67 @@
    "ticker": "GOOGL",
    "nombre": "Alphabet (A)",
    "motivo": "tendencia",
-   "momentum": -0.05684988436969263,
-   "rel_1m": -0.06177445137497728,
-   "volatilidad": 0.43037167555008626,
-   "descuento": 0.2980534231103382,
-   "fiabilidad": 0.7272727272727273,
-   "n_fiabilidad": 11
+   "momentum": -0.04233374069040885,
+   "rel_1m": -0.05228932716937218,
+   "volatilidad": 0.4294335278133492,
+   "descuento": 0.30004443077343723,
+   "fiabilidad": 0.75,
+   "n_fiabilidad": 12
   },
   {
    "ticker": "NVDA",
    "nombre": "NVIDIA",
    "motivo": "tendencia",
-   "momentum": -0.18761566829180476,
-   "rel_1m": -0.10824216959231114,
-   "volatilidad": 0.8289491758464849,
-   "descuento": 0.42781963552141355,
-   "fiabilidad": 0.9090909090909091,
-   "n_fiabilidad": 11
+   "momentum": -0.1626499986399682,
+   "rel_1m": -0.08292877492164041,
+   "volatilidad": 0.8281162795986625,
+   "descuento": 0.43543918434191187,
+   "fiabilidad": 0.9166666666666666,
+   "n_fiabilidad": 12
   },
   {
    "ticker": "TSM",
    "nombre": "TSMC (ADR)",
    "motivo": "volatilidad",
-   "momentum": 0.2237233634832958,
-   "rel_1m": -0.06832670230638793,
-   "volatilidad": 0.610043964623495,
-   "descuento": 0.2950943625457827,
+   "momentum": 0.2727640021977762,
+   "rel_1m": -0.045934840359739826,
+   "volatilidad": 0.6096376813806057,
+   "descuento": 0.2998229345477893,
    "fiabilidad": 1.0,
-   "n_fiabilidad": 11
+   "n_fiabilidad": 12
   },
   {
    "ticker": "CRWD",
    "nombre": "CrowdStrike",
    "motivo": "volatilidad",
-   "momentum": 0.9771805903048993,
-   "rel_1m": 0.13859599908694453,
-   "volatilidad": 0.6617420670832016,
-   "descuento": 0.024241481758397465,
-   "fiabilidad": 0.9090909090909091,
-   "n_fiabilidad": 11
+   "momentum": 0.9592540321597511,
+   "rel_1m": 0.16652674830334968,
+   "volatilidad": 0.6619600738296142,
+   "descuento": 0.033314130801634145,
+   "fiabilidad": 0.9166666666666666,
+   "n_fiabilidad": 12
   },
   {
    "ticker": "PANW",
    "nombre": "Palo Alto Networks",
    "motivo": "volatilidad",
-   "momentum": 1.1619479703483804,
-   "rel_1m": 0.2763895487245338,
-   "volatilidad": 0.6352338211385672,
-   "descuento": -0.0,
+   "momentum": 1.1277495014046903,
+   "rel_1m": 0.3027065696001132,
+   "volatilidad": 0.636506721372974,
+   "descuento": 0.01673296161164939,
    "fiabilidad": 1.0,
-   "n_fiabilidad": 11
+   "n_fiabilidad": 12
   },
   {
    "ticker": "NET",
    "nombre": "Cloudflare (A)",
    "motivo": "volatilidad",
-   "momentum": 0.6529646489509107,
-   "rel_1m": 0.23890574422854183,
-   "volatilidad": 0.7974350138119889,
-   "descuento": -0.0,
-   "fiabilidad": 0.7272727272727273,
-   "n_fiabilidad": 11
+   "momentum": 0.665664803792851,
+   "rel_1m": 0.2437407506549094,
+   "volatilidad": 0.798159262825047,
+   "descuento": 0.015826972851862853,
+   "fiabilidad": 0.75,
+   "n_fiabilidad": 12
   },
   {
    "ticker": "MC.PA",
@@ -125,12 +125,12 @@
    "ticker": "LULU",
    "nombre": "Lululemon",
    "motivo": "tendencia",
-   "momentum": -0.5245130293076592,
-   "rel_1m": -0.02985486239054469,
-   "volatilidad": 0.4497832157245647,
-   "descuento": 0.5466926144296063,
-   "fiabilidad": 0.6363636363636364,
-   "n_fiabilidad": 11
+   "momentum": -0.5068590672966419,
+   "rel_1m": -0.03162386760851399,
+   "volatilidad": 0.44999111313106643,
+   "descuento": 0.542986837916436,
+   "fiabilidad": 0.5833333333333334,
+   "n_fiabilidad": 12
   },
   {
    "ticker": "MRL.MC",
@@ -147,12 +147,12 @@
    "ticker": "KRC",
    "nombre": "Kilroy Realty",
    "motivo": "tendencia",
-   "momentum": -0.024736576471984906,
-   "rel_1m": -0.046661402814796804,
-   "volatilidad": 0.32393828136799097,
-   "descuento": 0.1706307765834839,
+   "momentum": -0.031536613399745894,
+   "rel_1m": -0.03407262531366517,
+   "volatilidad": 0.3239961250151408,
+   "descuento": 0.17344302447638216,
    "fiabilidad": 1.0,
-   "n_fiabilidad": 11
+   "n_fiabilidad": 12
   }
  ]
 }
