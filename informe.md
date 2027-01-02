@@ -1,4 +1,4 @@
-# Edgr · informe del 2027-01-01
+# Edgr · informe del 2027-01-02
 
 Modelo v0.1. Previsiones: rango con un 80% de confianza.
 
@@ -67,6 +67,6 @@ No pasan los filtros: Alphabet (A) (tendencia); NVIDIA (tendencia); TSMC (ADR) (
 
 ## Cómo va Edgr (previsiones ya vencidas)
 
-- Evaluadas: 202 (hoy: 13)
+- Evaluadas: 202 (hoy: 0)
 - Cobertura del rango: 81% (objetivo: 80%, hipótesis H1)
 - Acierto de dirección: 59% en 190 previsiones (hipótesis H2)

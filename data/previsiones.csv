@@ -645,3 +645,37 @@ fecha_prevision,ticker,nombre,horizonte,sesiones,precio_base,minimo,maximo,confi
 2027-01-01,MRL.MC,Merlin Properties,1m,21,11.42,10.3391,12.6139,0.8,baja,0.1,abierta
 2027-01-01,KRC,Kilroy Realty,1s,5,32.33,30.4933,34.2774,0.8,baja,0.1,abierta
 2027-01-01,KRC,Kilroy Realty,1m,21,32.33,28.6779,36.4471,0.8,baja,0.1,abierta
+2027-01-02,VWCE.DE,FTSE All-World (VWCE),1s,5,173.14,167.0938,179.405,0.8,sube,0.1,abierta
+2027-01-02,VWCE.DE,FTSE All-World (VWCE),1m,21,173.14,160.9759,186.2233,0.8,sube,0.1,abierta
+2027-01-02,^GSPC,S&P 500,1s,5,7265.6099,6979.7624,7563.1639,0.8,sube,0.1,abierta
+2027-01-02,^GSPC,S&P 500,1m,21,7265.6099,6691.8819,7888.5265,0.8,sube,0.1,abierta
+2027-01-02,^NDX,Nasdaq-100,1s,5,27264.3594,25675.7275,28951.2846,0.8,sube,0.1,abierta
+2027-01-02,^NDX,Nasdaq-100,1m,21,27264.3594,24108.0726,30833.8749,0.8,sube,0.1,abierta
+2027-01-02,^SOX,Semiconductores (SOX),1s,5,9339.9199,8224.8181,10606.2047,0.8,sube,0.1,abierta
+2027-01-02,^SOX,Semiconductores (SOX),1m,21,9339.9199,7197.5101,12120.0392,0.8,sube,0.1,abierta
+2027-01-02,ANT,Anthropic,1s,5,144.7,121.3124,172.5964,0.8,sin dato,0.1,abierta
+2027-01-02,ANT,Anthropic,1m,21,144.7,100.8232,207.6714,0.8,sin dato,0.1,abierta
+2027-01-02,AMZN,Amazon,1s,5,270.02,253.3131,287.8287,0.8,sube,0.1,abierta
+2027-01-02,AMZN,Amazon,1m,21,270.02,236.8915,307.7814,0.8,sube,0.1,abierta
+2027-01-02,GOOGL,Alphabet (A),1s,5,281.25,260.2702,303.9209,0.8,baja,0.1,abierta
+2027-01-02,GOOGL,Alphabet (A),1m,21,281.25,239.935,329.6791,0.8,baja,0.1,abierta
+2027-01-02,NVDA,NVIDIA,1s,5,134.85,116.125,156.5943,0.8,baja,0.1,abierta
+2027-01-02,NVDA,NVIDIA,1m,21,134.85,99.2645,183.1926,0.8,baja,0.1,abierta
+2027-01-02,TSM,TSMC (ADR),1s,5,339.09,303.7517,378.5395,0.8,sube,0.1,abierta
+2027-01-02,TSM,TSMC (ADR),1m,21,339.09,270.6213,424.8817,0.8,sube,0.1,abierta
+2027-01-02,ASML.AS,ASML,1s,5,1290.2,1175.4964,1416.0962,0.8,sube,0.1,abierta
+2027-01-02,ASML.AS,ASML,1m,21,1290.2,1066.0767,1561.4411,0.8,sube,0.1,abierta
+2027-01-02,CRWD,CrowdStrike,1s,5,269.57,239.2066,303.7875,0.8,sube,0.1,abierta
+2027-01-02,CRWD,CrowdStrike,1m,21,269.57,211.0142,344.3749,0.8,sube,0.1,abierta
+2027-01-02,PANW,Palo Alto Networks,1s,5,514.17,458.3571,576.7791,0.8,sube,0.1,abierta
+2027-01-02,PANW,Palo Alto Networks,1m,21,514.17,406.2904,650.6942,0.8,sube,0.1,abierta
+2027-01-02,NET,Cloudflare (A),1s,5,410.41,355.3378,474.0175,0.8,sube,0.1,abierta
+2027-01-02,NET,Cloudflare (A),1m,21,410.41,305.474,551.3934,0.8,sube,0.1,abierta
+2027-01-02,MC.PA,LVMH,1s,5,367.45,352.6828,382.8356,0.8,baja,0.1,abierta
+2027-01-02,MC.PA,LVMH,1m,21,367.45,337.8239,399.6742,0.8,baja,0.1,abierta
+2027-01-02,LULU,Lululemon,1s,5,98.66,90.9623,107.0091,0.8,baja,0.1,abierta
+2027-01-02,LULU,Lululemon,1m,21,98.66,83.5294,116.5314,0.8,baja,0.1,abierta
+2027-01-02,MRL.MC,Merlin Properties,1s,5,11.42,10.8792,11.9877,0.8,baja,0.1,abierta
+2027-01-02,MRL.MC,Merlin Properties,1m,21,11.42,10.3391,12.6139,0.8,baja,0.1,abierta
+2027-01-02,KRC,Kilroy Realty,1s,5,32.33,30.4933,34.2774,0.8,baja,0.1,abierta
+2027-01-02,KRC,Kilroy Realty,1m,21,32.33,28.6779,36.4471,0.8,baja,0.1,abierta

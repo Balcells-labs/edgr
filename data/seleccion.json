@@ -1,5 +1,5 @@
 {
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "definitiva": false,
  "criterios_con_datos": [
   "momentum",
@@ -48,7 +48,7 @@
    "ticker": "GOOGL",
    "nombre": "Alphabet (A)",
    "motivo": "tendencia",
-   "momentum": -0.04233374069040885,
+   "momentum": -0.042333647317463696,
    "rel_1m": -0.05228932716937218,
    "volatilidad": 0.4294335278133492,
    "descuento": 0.30004443077343723,
@@ -70,7 +70,7 @@
    "ticker": "TSM",
    "nombre": "TSMC (ADR)",
    "motivo": "volatilidad",
-   "momentum": 0.2727640021977762,
+   "momentum": 0.27276426435812917,
    "rel_1m": -0.045934840359739826,
    "volatilidad": 0.6096376813806057,
    "descuento": 0.2998229345477893,
@@ -147,10 +147,10 @@
    "ticker": "KRC",
    "nombre": "Kilroy Realty",
    "motivo": "tendencia",
-   "momentum": -0.031536613399745894,
+   "momentum": -0.0315367182252102,
    "rel_1m": -0.03407262531366517,
    "volatilidad": 0.3239961250151408,
-   "descuento": 0.17344302447638216,
+   "descuento": 0.17344294386432912,
    "fiabilidad": 1.0,
    "n_fiabilidad": 12
   }
